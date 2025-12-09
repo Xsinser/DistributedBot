@@ -1,0 +1,158 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.9 Chrome/134.0.6998.205 Electron/35.4.0 Safari/537.36" version="27.0.9">
+  <diagram name="Страница — 1" id="Q0nxXhSjkZPjoewRE4uI">
+    <mxGraphModel dx="3252" dy="1698" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-2" value="" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="70" width="1780" height="750" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-1" target="OWx70jE5ICJUiD0eLM6D-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-11" value="&lt;b&gt;ПОЛУЧАЕТ&lt;/b&gt;&lt;div&gt;[REST API]&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-10">
+          <mxGeometry x="0.3405" y="1" relative="1" as="geometry">
+            <mxPoint x="20" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Telegram" c4Type="Web app" c4Technology="Http" c4Description="" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="OWx70jE5ICJUiD0eLM6D-1">
+          <mxCell style="shape=mxgraph.c4.webBrowserContainer2;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;strokeColor=#118ACD;fillColor=#23A2D9;strokeColor=#118ACD;strokeColor2=#0E7DAD;fontSize=12;fontColor=#ffffff;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1" parent="1">
+            <mxGeometry x="-190" y="380" width="240" height="160" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="MessageGetter" c4Type="Component" c4Technology=".NET Service" c4Description="Сервис получает сообщения пользователей. Если пользователь существуют, передает данные дальше в Message RabbitMQ в очередь для контроллера сессий. В противном случае отправляет сообщение в очередь для сервиса отправки сообщений." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="OWx70jE5ICJUiD0eLM6D-3">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="340" y="280" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="MessageSender" c4Type="Component" c4Technology=".NET Service" c4Description="Сервис получает сообщения из очереди Message RabbitMQ. Данные для отправки сообщений получаются из Main PostgreSQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="OWx70jE5ICJUiD0eLM6D-4">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="350" y="590" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-5" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;Main PostgreSQL&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="140" width="170" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-4" target="OWx70jE5ICJUiD0eLM6D-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-14" value="&lt;b&gt;ОТПРАВЛЯЕТ&lt;/b&gt;&lt;br&gt;&lt;div&gt;[REST API]&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-12">
+          <mxGeometry x="-0.4222" y="-1" relative="1" as="geometry">
+            <mxPoint x="22" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0;entryDx=0;entryDy=55;entryPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-3" target="OWx70jE5ICJUiD0eLM6D-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-16" value="&lt;b&gt;ПРОВЕРЯЕТ ПОЛЬЗОВАТЕЛЕЙ&lt;/b&gt;&lt;div&gt;[SQL]&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-15">
+          <mxGeometry x="0.1907" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0;entryDx=0;entryDy=135;entryPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-4" target="OWx70jE5ICJUiD0eLM6D-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="440" />
+              <mxPoint x="660" y="440" />
+              <mxPoint x="660" y="275" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-18" value="&lt;b&gt;ПОЛУЧАЕТ ДАННЫЕ&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;О ПОЛЬЗОВАТЕЛЯХ&lt;/b&gt;&lt;div&gt;[SQL]&lt;/div&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-17">
+          <mxGeometry x="0.3688" y="1" relative="1" as="geometry">
+            <mxPoint x="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-19" target="OWx70jE5ICJUiD0eLM6D-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-26" value="&lt;b&gt;ПОЛУЧАЕТ ДАННЫЕ&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;К ОБРАБОТКЕ&lt;/b&gt;&lt;br&gt;&lt;div&gt;[AMQP]&lt;/div&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-25">
+          <mxGeometry x="-0.1867" y="1" relative="1" as="geometry">
+            <mxPoint x="9" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Message RabbitMQ" c4Type="Container" c4Technology="RabbitMQ" c4Description="RabbitMQ содержит набор очередей как для отправки пользователям, так и для контроллера сессий" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="OWx70jE5ICJUiD0eLM6D-19">
+          <mxCell style="shape=cylinder3;size=15;direction=south;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;spacingBottom=0;" vertex="1" parent="1">
+            <mxGeometry x="780" y="430" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;strokeWidth=2;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-3" target="OWx70jE5ICJUiD0eLM6D-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-21" value="&lt;b&gt;1. ЗАПОЛНЯЕТ ОЧЕРЕДЬ СЕССИЙ&lt;/b&gt;&lt;div&gt;&lt;b&gt;2. ЗАПОЛНЯЕТ ОЧЕРЕДЬ СООБЩЕНИЙ&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;НЕ АВТОРИЗОВАННЫХ ПОЛЬЗОВАТЕЛЕЙ&lt;br&gt;&lt;/b&gt;&lt;div&gt;&lt;div&gt;[AMQP]&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-20">
+          <mxGeometry x="0.1268" y="4" relative="1" as="geometry">
+            <mxPoint x="-31" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-19" target="OWx70jE5ICJUiD0eLM6D-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-23" value="&lt;b&gt;ПОЛУЧАЕТ ДАННЫЕ&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;О ПОЛЬЗОВАТЕЛЯХ&lt;/b&gt;&lt;div&gt;[AMQP]&lt;/div&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-22">
+          <mxGeometry x="0.2683" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="SessionController" c4Type="Component" c4Technology=".NET Service" c4Description="Сервис получает сообщения из Message RabbitMQ и отправляет их в DomainWorker, где есть кэш или в наиболее свободный" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="OWx70jE5ICJUiD0eLM6D-24">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="1170" y="430" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-27" target="OWx70jE5ICJUiD0eLM6D-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-31" value="&lt;div&gt;&lt;div&gt;&lt;b&gt;ПОЛУЧАЕТ ДАННЫЕ О СЕССИИ&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;И ХРАНИТ ДАННЫЕ&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;О СОСТАВЕ КЭША&lt;/b&gt;&lt;/div&gt;&lt;div&gt;[SQL]&lt;/div&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-30">
+          <mxGeometry x="-0.0854" y="-3" relative="1" as="geometry">
+            <mxPoint x="-10" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-27" target="OWx70jE5ICJUiD0eLM6D-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-35" value="&lt;b&gt;ПОЛУЧАЕТ ДАННЫЕ&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;О ПОЛЬЗОВАТЕЛЯХ&lt;/b&gt;&lt;div&gt;[RESP]&lt;/div&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-34">
+          <mxGeometry x="-0.4652" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Domain Worker" c4Type="Component" c4Technology=".NET Service" c4Description="Выполняет логику предметной области. Получает данные из Domain RabbitMQ. Хранит данные о выполненой логике в кэше Redis" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="OWx70jE5ICJUiD0eLM6D-27">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1" parent="1">
+            <mxGeometry x="1490" y="175" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-28" target="OWx70jE5ICJUiD0eLM6D-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-38" value="&lt;b&gt;ПОЛУЧАЕТ СООБЩЕНИЕ&lt;/b&gt;&lt;div&gt;&lt;b&gt;ДЛЯ ВЫПОЛНЕНИЯ&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;ЛОГИКИ ПРЕДМЕТНОЙ&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;ОБЛАСТИ&lt;br&gt;&lt;/b&gt;&lt;div&gt;[AMQP]&lt;/div&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-36">
+          <mxGeometry x="0.0722" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Message RabbitMQ" c4Type="Container" c4Technology="RabbitMQ" c4Description="RabbitMQ содержит набор очередей как для отправки пользователям, так и для контроллера сессий" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="OWx70jE5ICJUiD0eLM6D-28">
+          <mxCell style="shape=cylinder3;size=15;direction=south;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;spacingBottom=0;" vertex="1" parent="1">
+            <mxGeometry x="1490" y="630" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Domain Redis" c4Type="Container" c4Technology="Redis" c4Description="Содержит кэш сессии пользователя, для уменьгения времени ответа пользователю" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="OWx70jE5ICJUiD0eLM6D-29">
+          <mxCell style="shape=cylinder3;size=15;direction=south;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;spacingBottom=0;" vertex="1" parent="1">
+            <mxGeometry x="1800" y="420" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-24" target="OWx70jE5ICJUiD0eLM6D-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-33" value="&lt;b&gt;ЗАПОЛНЯЕТ ОЧЕРЕДЬ&lt;/b&gt;&lt;div&gt;&lt;b&gt;ДЛЯ ВЫПОЛНЕНИЯ&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;ЛОГИКИ ПРЕДМЕТНОЙ&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;ОБЛАСТИ&lt;br&gt;&lt;/b&gt;&lt;div&gt;&lt;div&gt;[AMQP]&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-32">
+          <mxGeometry x="0.2264" y="4" relative="1" as="geometry">
+            <mxPoint x="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="OWx70jE5ICJUiD0eLM6D-27" target="OWx70jE5ICJUiD0eLM6D-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OWx70jE5ICJUiD0eLM6D-40" value="&lt;b&gt;ЗАПОЛНЯЕТ ОЧЕРЕДЬ&lt;/b&gt;&lt;div&gt;&lt;b&gt;ПО РЕЗУЛЬТАТАМ ВЫПОЛНЕНИЯ&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;ЛОГИКИ ПРЕДМЕТНОЙ&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;ОБЛАСТИ&lt;br&gt;&lt;/b&gt;&lt;div&gt;[AMQP]&lt;/div&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="OWx70jE5ICJUiD0eLM6D-39">
+          <mxGeometry x="-0.0062" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
